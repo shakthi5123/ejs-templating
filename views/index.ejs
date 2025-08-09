@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie List</title>
+  </head>
+  <body>
+    <h1>🎬 My Movie List</h1>
+    <ul>
+      <% moviesList.forEach(movie => { %>
+      <li>
+        <a href="/movie/<%= movie.id %>"><%= movie.title %></a> - ⭐ <%=
+        movie.rating %>
+      </li>
+
+      <% }) %>
+
+      <h2>Add a Movie</h2>
+      <form action="/add" method="POST">
+        <input type="text" name="title" placeholder="Movie title" required />
+        <input
+          type="number"
+          step="0.1"
+          name="rating"
+          placeholder="Rating"
+          required
+        />
+        <button type="submit">Add</button>
+      </form>
+    </ul>
+  </body>
+</html>

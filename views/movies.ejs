@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title><%= movie.title %></title>
+</head>
+<body>
+    <h1><%= movie.title %></h1>
+    <p>⭐ Rating: <%= movie.rating %></p>
+    <% if (movie.rating >= 9) { %>
+        <p>🔥 Highly Recommended!</p>
+    <% } else { %>
+        <p>👍 Worth watching!</p>
+    <% } %>
+    <a href="/">Back to list</a>
+</body>
+</html>
